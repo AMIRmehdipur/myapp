@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(MMIS_DATA_DIR=__CMDSUB_OUTPUT__/.mmis-test-data LOG_CONSOLE=false npx tsx -e ' *)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(MMIS_DATA_DIR=\"$\\(pwd\\)/.mmis-test-data\" LOG_CONSOLE=false npx tsx scripts/test-price.ts)"
+    ]
+  }
+}

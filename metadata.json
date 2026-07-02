@@ -1,0 +1,6 @@
+{
+  "name": "Mobile Market Intelligence System",
+  "description": "A professional Windows-style terminal for smartphone valuation, inspection, and real-time market intelligence featuring advanced AI vision and pricing diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
